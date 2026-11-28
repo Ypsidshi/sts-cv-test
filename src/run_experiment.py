@@ -233,7 +233,12 @@ def run_experiment(
             train_results = model.train(**train_kwargs)
             weights_dir = Path(train_results.save_dir)
             # чекпоинты и артефакты валидации — в папку запуска
-            for artifact in ("best.pt", "last.pt", "confusion_matrix.png", "results.csv"):
+            weights_subdir = weights_dir / "weights"
+            for artifact in ("best.pt", "last.pt"):
+                src = weights_subdir / artifact
+                if src.exists():
+                    shutil.copy2(src, run_dir / artifact)
+            for artifact in ("confusion_matrix.png", "results.csv"):
                 src = weights_dir / artifact
                 if src.exists():
                     shutil.copy2(src, run_dir / artifact)
