@@ -1,0 +1,19 @@
+# Конфигурация эксперимента детекции YOLO.
+# Значения можно переопределить флагами CLI (см. src/run_experiment.py --help).
+
+experiment:
+  name: yolo_traffic_mini
+  seed: 42
+
+model:
+  weights: yolo11n.pt   # предобученные веса, скачиваются автоматически
+  epochs: 5
+  imgsz: 640
+  batch: 8
+  lr0: 0.01
+  workers: 0
+  device: cpu           # cpu — воспроизводимо везде; при наличии GPU: "0"
+
+validation:
+  conf: 0.25
+  max_samples: 4        # сколько примеров предсказаний логируем в TensorBoard
