@@ -1,0 +1,23 @@
+# Веса моделей
+*.pt
+
+# Обработанные данные и кэши
+data/processed/
+data/raw/
+*.cache
+
+# Логи обучения (содержимое runs/, кроме README и .gitkeep)
+runs/**
+!runs/README.md
+!runs/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Мусор
+.DS_Store
+Thumbs.db
