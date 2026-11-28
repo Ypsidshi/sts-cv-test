@@ -1,0 +1,37 @@
+{
+  "input": "data\\processed",
+  "num_classes": 11,
+  "classes": [
+    "bicycle",
+    "car",
+    "motorcycle",
+    "bus",
+    "truck",
+    "lorry",
+    "trailer",
+    "police",
+    "ambulance",
+    "fire_truck",
+    "pedestrian"
+  ],
+  "images_total": 40,
+  "images_corrupt": [],
+  "images_without_labels": [],
+  "labels_without_images": [],
+  "label_issues": [],
+  "boxes_total": 804,
+  "boxes_per_class": {
+    "bicycle": 4,
+    "car": 487,
+    "motorcycle": 11,
+    "bus": 20,
+    "truck": 31,
+    "lorry": 5,
+    "trailer": 8,
+    "police": 11,
+    "ambulance": 10,
+    "fire_truck": 8,
+    "pedestrian": 209
+  },
+  "ok": true
+}
